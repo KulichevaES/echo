@@ -10,11 +10,11 @@ public class PostmanEchoTest {
 
         given()
                 .baseUri("https://postman-echo.com")
-                .body("Hi!")
+                .body("Auf Wiedersehen!")
                 .when().log().all()
                 .post("/post")
                 .then().log().all()
                 .statusCode(200)
-                .body("data", org.hamcrest.Matchers.equalTo("Hello!"));
+                .body("data", org.hamcrest.Matchers.equalTo("Auf Wiedersehen!"));
     }
 }
